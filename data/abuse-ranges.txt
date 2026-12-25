@@ -1,0 +1,30 @@
+# PGClockTB curated abuse / scanner CIDR blocklist (minimal profile)
+# Purpose: reduce inbound probes from known hostile / bulletproof hosting.
+# Format: one IPv4 CIDR per line. Lines starting with # are comments.
+# Wide cloud / VPS provider ranges (AWS, GCP, Azure, DO, Vultr, OVH, Contabo,
+# Linode) are intentionally omitted — they break legitimate clients and
+# toolbox re-installs. Use the aggressive profile for noisier lists.
+
+# Known hostile / bulletproof hosting aggregates (community curated subsets)
+5.188.0.0/16
+31.184.192.0/18
+37.49.224.0/19
+46.161.0.0/17
+78.128.0.0/17
+85.208.0.0/16
+91.200.12.0/22
+91.215.0.0/16
+95.215.0.0/17
+103.27.0.0/16
+103.75.0.0/16
+111.90.0.0/16
+185.156.0.0/16
+185.220.100.0/22
+185.234.0.0/16
+193.201.224.0/19
+194.26.0.0/16
+195.123.0.0/16
+212.192.0.0/16
+
+# Overly broad continent/country /8 blocks are intentionally omitted.
+# The abuse module also skips any CIDR with prefix length <= 8.
